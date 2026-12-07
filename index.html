@@ -22,6 +22,51 @@
       <button onclick="searchProperty()">Search Properties</button>
     </section>
 
+<section class="filters">
+    <h2>Find Your Property</h2>
+
+    <select id="propertyType">
+        <option value="">All BHK Types</option>
+        <option value="1RK">1RK</option>
+        <option value="1BHK">1BHK</option>
+        <option value="2BHK">2BHK</option>
+        <option value="3BHK">3BHK</option>
+    </select>
+
+    <select id="listingType">
+        <option value="">Rent or Resale</option>
+        <option value="Rent">Rent</option>
+        <option value="Resale">Resale</option>
+    </select>
+
+    <select id="location">
+        <option value="">All Locations</option>
+        <option value="Kalyan">Kalyan</option>
+        <option value="Dombivli">Dombivli</option>
+        <option value="Thakurli">Thakurli</option>
+    </select>
+
+    <input
+        type="number"
+        id="maxBudget"
+        placeholder="Maximum budget (₹)"
+    >
+
+    <input
+        type="number"
+        id="maxDeposit"
+        placeholder="Maximum deposit (₹)"
+    >
+
+    <button onclick="filterProperties()">
+        Apply Filters
+    </button>
+
+    <button onclick="resetFilters()">
+        Reset Filters
+    </button>
+</section>
+
     <section class="properties">
       <h2>Featured Properties</h2>
       <div id="property-list">
